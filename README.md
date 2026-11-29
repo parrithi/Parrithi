@@ -1,9 +1,17 @@
+<!-- ===================================================== -->
+<!--                    ANIMATED FOOTER                    -->
+<!-- ===================================================== -->
 
-<!-- ================= HEADER ================= -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:DB7093,100:FF69B4&height=120&section=footer" width="100%" alt="Animated Footer" />
+
+</div>
+<!-- ===================================================== -->
+<!--                    ANIMATED HEADER                    -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:DB7093,100:8A2BE2&height=200&section=header&text=Parrithi%20Ela&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20Finance%20%26%20Business%20Analytics&descAlignY=58&descSize=18" width="100%" />
+
 
 # Hey there! 👋 I'm Parrithi
 
@@ -23,13 +31,17 @@
 <img src="https://img.shields.io/badge/Email-Contact-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=parrithi&label=PROFILE+VIEWS&color=FF69B4&style=flat-square" />
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ===================================================== -->
+<!--                       ABOUT ME                        -->
+<!-- ===================================================== -->
 
 ## 👨‍💻 About Me
 
@@ -53,7 +65,9 @@ I enjoy exploring datasets, writing SQL queries, building analytical reports, id
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ===================================================== -->
+<!--                    TECHNICAL SKILLS                   -->
+<!-- ===================================================== -->
 
 ## 🛠️ Technical Skills
 
@@ -80,7 +94,9 @@ I enjoy exploring datasets, writing SQL queries, building analytical reports, id
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ===================================================== -->
+<!--                    FEATURED PROJECTS                  -->
+<!-- ===================================================== -->
 
 ## 🚀 Featured Projects
 
@@ -157,11 +173,13 @@ Here are some of my data analytics and database projects.
 
 **Tools:** SQL, PostgreSQL
 
-🔗 [Explore Repository](https://github.com/parrithi)
+🔗 [Explore My GitHub](https://github.com/parrithi)
 
 ---
 
-<!-- ================= EXPERIENCE ================= -->
+<!-- ===================================================== -->
+<!--                   INDUSTRY EXPERIENCE                 -->
+<!-- ===================================================== -->
 
 ## 💼 Industry Experience
 
@@ -185,7 +203,9 @@ Here are some of my data analytics and database projects.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ===================================================== -->
+<!--                    GITHUB STATISTICS                  -->
+<!-- ===================================================== -->
 
 ## 📈 GitHub Statistics
 
@@ -195,7 +215,7 @@ Here are some of my data analytics and database projects.
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parrithi&layout=compact&theme=radical&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=parrithi&theme=radical&hide_border=true" />
 
@@ -203,19 +223,23 @@ Here are some of my data analytics and database projects.
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
+<!-- ===================================================== -->
+<!--                  CONTRIBUTION GRAPH                   -->
+<!-- ===================================================== -->
 
 ## 📊 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=parrithi&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=parrithi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Parrithi GitHub Contribution Activity" />
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ===================================================== -->
+<!--                     LET'S CONNECT                     -->
+<!-- ===================================================== -->
 
 ## 🤝 Let's Connect!
 
@@ -237,6 +261,11 @@ I'm always interested in connecting with professionals, learning new technologie
 
 **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:DB7093,100:FF69B4&height=120&section=footer" width="100%" />
+<!-- ===================================================== -->
+<!--                    ANIMATED FOOTER                    -->
+<!-- ===================================================== -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:DB7093,100:FF69B4&height=120&section=footer" width="100%" alt="Animated Footer" />
 
 </div>
+
