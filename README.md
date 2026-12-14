@@ -1,130 +1,45 @@
-<div align="center">
+<a href="https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-03-monthly-cohort-retention">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/parrithi/Parrithi/main/assets/retention-mobile.svg">
+    <img width="100%" src="./assets/retention.svg" alt="Parrithi Ela, Data Analyst. SQL, Power BI and Excel. Sample buyer retention in Q1 2024. January buyers went from 100% to 50% to 25%. February buyers went from 100% to 0%. March buyers have only their first month on record.">
+  </picture>
+</a>
 
-# Parrithi Ela
+<p align="center">
+  <strong>Open to entry-level Data Analyst, BI Analyst and Business Analyst roles</strong><br>
+  Chennai, India &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/parrithi-ela-7033312b9/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:parrithi1008@gmail.com">Email me</a>
+</p>
 
-### Data Analytics · Business Intelligence · Business Analytics
+## Customer analytics in PostgreSQL
 
-**MBA in Business Analytics & Finance** · Chennai, India
+**[Which buyers came back?](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-03-monthly-cohort-retention)**  
+I grouped nine sample buyers by their first purchase month. Of January’s four new buyers, two bought again in February and one in March. The **0%** in the February row means none of that group returned in March. A dash marks a month beyond the study period. [View the retention query](https://github.com/parrithi/sql-business-case-files/blob/main/cases/case-03-monthly-cohort-retention/queries/04_complete_retention_matrix.sql)
 
-Turning raw data into reliable metrics, clear insights and actionable business recommendations.
+**[Did every engaged user buy?](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-02-product-usage-funnel-analysis)**  
+In a four-user sample, two people reached five events and two made a purchase. Dividing those counts suggested 100% conversion. I matched user IDs and found that just **50%** of engaged users made a purchase. [View the validation query](https://github.com/parrithi/sql-business-case-files/blob/main/cases/case-02-product-usage-funnel-analysis/queries/04_validate_funnel.sql)
 
-<a href="https://www.linkedin.com/in/parrithi-ela-7033312b9/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" /></a>
-<a href="mailto:parrithi1008@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-334155?style=flat-square" /></a>
-<img alt="Open to analytics roles" src="https://img.shields.io/badge/Open%20to-Analytics%20roles-087F5B?style=flat-square" />
+[Session analysis](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-01-why-activity-is-not-engagement) &nbsp; · &nbsp; [Regional rankings with ties](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-04-regional-product-revenue-ranking) &nbsp; · &nbsp; [All SQL case studies](https://github.com/parrithi/sql-business-case-files)
 
-</div>
+## Selected projects
 
----
+| Project | What I did |
+| :--- | :--- |
+| [Sales data warehouse](https://github.com/parrithi/sql-data-warehouse-project) | Combined six CRM and ERP files into a SQL Server star schema covering **27,659 orders**. Included [quality checks](https://github.com/parrithi/sql-data-warehouse-project/blob/main/tests/quality_checks_gold.sql) for duplicate keys and unmatched sales. |
+| [Monday Coffee](https://github.com/parrithi/Monday-Coffee-Business-Analytics) | Recommended **Pune** for expansion based on revenue and rent per customer. Jaipur had the lowest rent per customer, while Delhi had the largest potential market. |
+| [Spotify streaming](https://github.com/parrithi/Spotify-Streaming-Analytics) | Used `EXPLAIN ANALYZE` to compare PostgreSQL query plans. Adding an artist index cut one sample query’s runtime from **12.401 ms to 0.151 ms**. |
+| [Zepto retail](https://github.com/parrithi/Zepto-Retail-Analytics-PostgreSQL) | Compared discounts across categories and identified high-value items that were out of stock in a dataset of **3,700+ products**. |
 
-## Portfolio at a glance
-
-| SQL projects | Business investigations | Data warehouse |
-| :---: | :---: | :---: |
-| **8** project repositories | **3** published case studies | **3** architecture layers |
-| PostgreSQL & SQL Server | Sessionization, funnels & retention | Bronze → Silver → Gold |
-
-I am an MBA graduate with hands-on experience in data preparation, analytical SQL, data modeling, reporting and statistical analysis. My focus is on understanding the business question first, validating the evidence and communicating findings clearly.
-
-## Featured work
-
-### [SQL Data Warehouse](https://github.com/parrithi/sql-data-warehouse-project)
-**Data engineering & BI foundations** · SQL Server / T-SQL
-
-Integrated CRM and ERP datasets through a three-layer ETL architecture, built a star schema and documented data quality checks. The project connects data preparation with business-ready sales analytics.
-
-```mermaid
-flowchart LR
-    A["CRM + ERP"] --> B["Bronze · Raw"]
-    B --> C["Silver · Clean"]
-    C --> D["Gold · Model"]
-    D --> E["Business insights"]
-```
-
-### [SQL Business Case Files](https://github.com/parrithi/sql-business-case-files)
-**Product & customer analytics** · PostgreSQL
-
-A growing collection of business investigations that connect SQL to decision-making. Each case includes definitions, analytical queries, findings, recommendations and limitations.
-
-| Case | Business question | Analytical technique |
-|---|---|---|
-| [01 · User sessionization](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-01-why-activity-is-not-engagement) | Does activity represent meaningful engagement? | Sessionization, LAG, running totals |
-| [02 · Product usage funnel](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-02-product-usage-funnel-analysis) | Do funnel counts reflect the same users progressing? | Conditional aggregation, KPI validation |
-| [03 · Monthly cohort retention](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-03-monthly-cohort-retention) | Are customers returning after acquisition? | Cohort analysis, calendar spine, reactivation |
-
-### More analytical projects
-
-| Project | Business application | Technical focus |
-|---|---|---|
-| [Monday Coffee](https://github.com/parrithi/Monday-Coffee-Business-Analytics) | City-level market expansion | CTEs, ranking, sales growth |
-| [Spotify Streaming](https://github.com/parrithi/Spotify-Streaming-Analytics) | Streaming insights and query performance | Indexing, EXPLAIN ANALYZE; reported 98.8% execution-time reduction in a sample benchmark |
-| [Library Operations](https://github.com/parrithi/Library-Operations-Analytics) | Operational reporting and book inventory | Relational modeling, stored procedures |
-| [Zepto Retail](https://github.com/parrithi/Zepto-Retail-Analytics-PostgreSQL) | Pricing, discounts and inventory availability | Data cleaning, category KPIs |
-| [Netflix Content](https://github.com/parrithi/Netflix-Content-Analytics-SQL) | Content catalog and regional trends | String functions, aggregation |
-| [Retail Sales](https://github.com/parrithi/Retail-Sales-Analysis-SQL-Project) | Sales and customer purchasing patterns | EDA, window functions |
-
----
-
-## Technical toolkit
-
-### SQL & data modeling
-
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-A4262C?style=flat-square" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-
-Joins · CTEs · Window functions · Indexing · Query optimization · Stored procedures · ETL · Star schema · Data quality checks
-
-### Business intelligence & reporting
-
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-B88400?style=flat-square" /> <img alt="DAX" src="https://img.shields.io/badge/DAX-475569?style=flat-square" /> <img alt="Power Query" src="https://img.shields.io/badge/Power%20Query-475569?style=flat-square" /> <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square" />
-
-Data transformation · KPI reporting · Data visualization · Pivot Tables · Slicers
-
-### Statistics & programming
-
-<img alt="SPSS" src="https://img.shields.io/badge/SPSS-174EA6?style=flat-square" /> <img alt="Python (foundations)" src="https://img.shields.io/badge/Python%20(foundations)-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-3977A8?style=flat-square&logo=numpy&logoColor=white" />
-
-Descriptive statistics · Correlation · Logistic regression · Foundational Python data analysis
-
-### Business analytics
-
-<img alt="Funnel analysis" src="https://img.shields.io/badge/Funnel%20analysis-0F766E?style=flat-square" /> <img alt="Cohort retention" src="https://img.shields.io/badge/Cohort%20retention-0F766E?style=flat-square" /> <img alt="Root cause investigation" src="https://img.shields.io/badge/Root%20cause%20investigation-0F766E?style=flat-square" /> <img alt="Customer analytics" src="https://img.shields.io/badge/Customer%20analytics-0F766E?style=flat-square" />
-
-Metric definition · Hypothesis-driven investigation · Sales analytics · Inventory analysis · Business recommendations
-
----
+[Library operations](https://github.com/parrithi/Library-Operations-Analytics) &nbsp; · &nbsp; [Netflix catalogue](https://github.com/parrithi/Netflix-Content-Analytics-SQL) &nbsp; · &nbsp; [Retail sales](https://github.com/parrithi/Retail-Sales-Analysis-SQL-Project)
 
 ## Experience & education
 
-**Bonfiglioli Transmissions Pvt. Ltd. — Data Analyst Intern**  
-Consolidated Excel production trackers, developed Pivot Table reports with slicers, standardized data entry and supported weekly supply chain reporting.
+**Bonfiglioli Transmissions · Data Analyst Intern**  
+I consolidated production trackers and built Excel PivotTables with slicers for weekly supply chain reports.
 
-**ATS Share Brokers Pvt. Ltd. — MBA Project Internship**  
-Academic customer churn and retention study using approximately 500 synthetic client records. Applied SQL, Excel and SPSS logistic regression to investigate churn drivers and propose retention strategies. The dataset was simulated, not sourced from company records.
+**ATS Share Brokers · MBA Project Intern**  
+For my academic churn study, I prepared 500 synthetic client records in SQL and Excel, then used logistic regression in SPSS to study which factors were associated with churn.
 
-**MBA — Business Analytics & Finance** · Crescent School of Business  
-**B.E. — Mechanical Engineering** · Knowledge Institute of Technology
+**MBA in Business Analytics & Finance** · Crescent School of Business  
+**B.E. in Mechanical Engineering** · Knowledge Institute of Technology
 
-## How I approach a business problem
-
-```mermaid
-flowchart LR
-    A["Business question"] --> B["Metric definition"]
-    B --> C["Data validation"]
-    C --> D["Analysis"]
-    D --> E["Findings & action"]
-```
-
-## Learning in public
-
-I use GitHub to document my analytics practice, build reproducible business cases and improve existing projects. My current focus is advanced SQL, Power BI, DAX and foundational Python analytics.
-
-The goal is consistent, meaningful progress: better queries, clearer explanations and more reliable results.
-
----
-
-<div align="center">
-
-**Open to entry-level Data Analyst, Business Analyst and BI Analyst opportunities.**
-
-[Connect on LinkedIn](https://www.linkedin.com/in/parrithi-ela-7033312b9/) · [Explore all repositories](https://github.com/parrithi?tab=repositories)
-
-</div>
+**Additional skills** &nbsp; Power BI (DAX, Power Query) · MySQL · Python basics (pandas, NumPy)
