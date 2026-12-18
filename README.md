@@ -1,45 +1,47 @@
-<a href="https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-03-monthly-cohort-retention">
+<a href="https://github.com/parrithi/equity-index-data-quality-analysis">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/parrithi/Parrithi/main/assets/retention-mobile.svg">
-    <img width="100%" src="./assets/retention.svg" alt="Parrithi Ela, Data Analyst. SQL, Power BI and Excel. Sample buyer retention in Q1 2024. January buyers went from 100% to 50% to 25%. February buyers went from 100% to 0%. March buyers have only their first month on record.">
+    <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/parrithi/Parrithi/main/assets/equity-mobile.svg">
+    <img width="100%" src="./assets/equity.svg" alt="Parrithi Ela · Equity index data analysis · MBA in Business Analytics and Finance · SQL, Excel and Power BI. After buybacks, promoter ownership rose by 32.1 basis points at Infosys in 2025, 11.6 at TCS in 2023 and 5.9 at Wipro in 2023.">
   </picture>
 </a>
 
 <p align="center">
-  <strong>Open to entry-level Data Analyst, BI Analyst and Business Analyst roles</strong><br>
-  Chennai, India &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/parrithi-ela-7033312b9/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:parrithi1008@gmail.com">Email me</a>
+  <strong>Open to entry-level Equity Index Data Analyst roles</strong> &nbsp; · &nbsp; Chennai, India &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/parrithi-ela-7033312b9/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:parrithi1008@gmail.com">Email</a>
 </p>
 
-## Customer analytics in PostgreSQL
+I’ve studied Indian equity markets independently for **over four years**, including futures and options (F&O). I’ve participated in share buybacks, applied for several IPOs and received allotments in multiple offerings.
 
-**[Which buyers came back?](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-03-monthly-cohort-retention)**  
-I grouped nine sample buyers by their first purchase month. Of January’s four new buyers, two bought again in February and one in March. The **0%** in the February row means none of that group returned in March. A dash marks a month beyond the study period. [View the retention query](https://github.com/parrithi/sql-business-case-files/blob/main/cases/case-03-monthly-cohort-retention/queries/04_complete_retention_matrix.sql)
+I use **SQL and Excel** to investigate questions I encounter as an investor. **How can shareholders own fewer shares but a larger stake?**
 
-**[Did every engaged user buy?](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-02-product-usage-funnel-analysis)**  
-In a four-user sample, two people reached five events and two made a purchase. Dividing those counts suggested 100% conversion. I matched user IDs and found that just **50%** of engaged users made a purchase. [View the validation query](https://github.com/parrithi/sql-business-case-files/blob/main/cases/case-02-product-usage-funnel-analysis/queries/04_validate_funnel.sql)
+## [Equity data analysis](https://github.com/parrithi/equity-index-data-quality-analysis) · Three Indian buybacks
 
-[Session analysis](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-01-why-activity-is-not-engagement) &nbsp; · &nbsp; [Regional rankings with ties](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-04-regional-product-revenue-ranking) &nbsp; · &nbsp; [All SQL case studies](https://github.com/parrithi/sql-business-case-files)
+Wipro’s promoters held 4.84% fewer shares after the buyback. The company’s total share count fell by 4.91%, so their stake rose by **5.9 basis points**.
 
-## Selected projects
+I rebuilt the closing share counts for **Infosys, TCS and Wipro** from public filings. Each total matched the issuer’s reported balance. I also tested 18 simulated records in Excel and PostgreSQL. Both tools flagged the same 15 exceptions.
 
-| Project | What I did |
+- **Share count reconciliation** · Omitting an employee allotment left my Infosys sample **223,060 shares short**. Both versions still showed **13.37%** promoter ownership after rounding.
+- **Review dates** · The allotment took effect on 20 November 2025. Infosys disclosed it a day later. I kept the dates separate so a reviewer can check what was known at a given cutoff.
+- **Free float** · I verified that non-promoters held 86.63% of Infosys. I would check for other restricted holdings before using that figure as free float.
+
+[Read the three-page report](https://github.com/parrithi/equity-index-data-quality-analysis/blob/main/reports/Parrithi_Ela_Infosys_Buyback_Review.pdf) &nbsp; · &nbsp; [Excel workbook](https://github.com/parrithi/equity-index-data-quality-analysis/blob/main/workbook/Equity_Review.xlsx) &nbsp; · &nbsp; [PostgreSQL checks](https://github.com/parrithi/equity-index-data-quality-analysis/blob/main/sql/review.sql) &nbsp; · &nbsp; [Filing references](https://github.com/parrithi/equity-index-data-quality-analysis/blob/main/docs/evidence.md)
+
+## More work in SQL
+
+| Project | What I checked |
 | :--- | :--- |
-| [Sales data warehouse](https://github.com/parrithi/sql-data-warehouse-project) | Combined six CRM and ERP files into a SQL Server star schema covering **27,659 orders**. Included [quality checks](https://github.com/parrithi/sql-data-warehouse-project/blob/main/tests/quality_checks_gold.sql) for duplicate keys and unmatched sales. |
-| [Monday Coffee](https://github.com/parrithi/Monday-Coffee-Business-Analytics) | Recommended **Pune** for expansion based on revenue and rent per customer. Jaipur had the lowest rent per customer, while Delhi had the largest potential market. |
-| [Spotify streaming](https://github.com/parrithi/Spotify-Streaming-Analytics) | Used `EXPLAIN ANALYZE` to compare PostgreSQL query plans. Adding an artist index cut one sample query’s runtime from **12.401 ms to 0.151 ms**. |
-| [Zepto retail](https://github.com/parrithi/Zepto-Retail-Analytics-PostgreSQL) | Compared discounts across categories and identified high-value items that were out of stock in a dataset of **3,700+ products**. |
+| [Sales data warehouse](https://github.com/parrithi/sql-data-warehouse-project) | Combined six CRM and ERP files in SQL Server and [checked for duplicate keys and unmatched sales](https://github.com/parrithi/sql-data-warehouse-project/blob/main/tests/quality_checks_gold.sql) across 27,659 orders. |
+| [Conversion analysis](https://github.com/parrithi/sql-business-case-files/tree/main/cases/case-02-product-usage-funnel-analysis) | Two engaged users and two buyers suggested 100% conversion. [Matching user IDs](https://github.com/parrithi/sql-business-case-files/blob/main/cases/case-02-product-usage-funnel-analysis/queries/04_validate_funnel.sql) revealed just 50% in this sample. |
+| [Query performance](https://github.com/parrithi/Spotify-Streaming-Analytics) | Used `EXPLAIN ANALYZE` to measure how indexing the artist column cut one PostgreSQL query from 12.401 ms to 0.151 ms. |
 
-[Library operations](https://github.com/parrithi/Library-Operations-Analytics) &nbsp; · &nbsp; [Netflix catalogue](https://github.com/parrithi/Netflix-Content-Analytics-SQL) &nbsp; · &nbsp; [Retail sales](https://github.com/parrithi/Retail-Sales-Analysis-SQL-Project)
-
-## Experience & education
-
-**Bonfiglioli Transmissions · Data Analyst Intern**  
-I consolidated production trackers and built Excel PivotTables with slicers for weekly supply chain reports.
+## Experience and education
 
 **ATS Share Brokers · MBA Project Intern**  
-For my academic churn study, I prepared 500 synthetic client records in SQL and Excel, then used logistic regression in SPSS to study which factors were associated with churn.
+I spoke with prospective clients about demat accounts. My MBA project used SQL, Excel and SPSS to study churn across 500 synthetic client records.
+
+**Bonfiglioli Transmissions · Data Analyst Intern**  
+I combined six production worksheets and built Excel PivotTables with slicers for weekly supply chain reports.
+
+**Technical skills** · SQL (joins, CTEs, window functions) · Excel · Power BI (Power Query, DAX) · Python basics (pandas, NumPy)
 
 **MBA in Business Analytics & Finance** · Crescent School of Business  
 **B.E. in Mechanical Engineering** · Knowledge Institute of Technology
-
-**Additional skills** &nbsp; Power BI (DAX, Power Query) · MySQL · Python basics (pandas, NumPy)
